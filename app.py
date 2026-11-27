@@ -1,2 +1,2 @@
 nama = input("Masukkan nama: ")
-print(f"Halo, {nama}! Versi CLI: v0.1.0")
+print(f"\nHalo, {nama}! Versi CLI: v0.1.0")
