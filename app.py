@@ -1,5 +1,5 @@
 import time
-
+print("-----------------------------------------------")
 while True:
     nama = input("Masukkan nama: ")
     if nama.isalpha:
@@ -7,4 +7,4 @@ while True:
 
 print()
 time.sleep(0.6)
-print(f"Halo, {nama}! Versi CLI: v0.2.1")
+print(f"Halo, {nama}! Versi CLI: v0.2.2")
